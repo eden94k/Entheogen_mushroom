@@ -2,69 +2,155 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style2.css">
-    <title>Entheogenic Mushrooms</title>
+    <title>Dose Generator - Entheogenic Mushrooms</title>
   </head>
   <body>
     <div class="flex-container">
       <header class="flex1"><h1>Entheogenic Mushrooms</h1></header>
-      <nav class="navbar flex2" >
+      <nav class="navbar flex2">
         <ul>
-          <li><a href="page1\index.html">Home</a> |</li>
-          <li><a href="C:\Users\edeni\Desktop\entheogen_mushroom\page2\gen.html">Dose Generator</a> |</li>
-          <li> <a href="C:\Users\edeni\Desktop\entheogen_mushroom\Dosage_guide\dguide.html">Dosage guide</a> |</li>
+          <li><a href="../page1/index.html">Home</a> |</li>
+          <li><a href="gen.html">Dose Generator</a> |</li>
+          <li><a href="../Dosage_guide/dguide.html">Dosage Guide</a> |</li>
           <li><a href="#">Ceremony</a> |</li>
           <li><a href="#">About</a></li>
         </ul>
       </nav>
-      <div class="flex3">
-        <table>
-          <tr>
-          <th>Dosage Generator</th>
-          </tr>
-          <tr>
-            <td>
-              <h2> Question</h2><br>
-              <input type="radio" class="genq" id="a">
-              <label> Yes </label><br><br>
-              <input type="radio" class="genq" id="b">
-              <label> No </label>
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <h2>Question</h2><br>
-              <input type="radio" class="genq" id="c">
-              <label> Yes </label><br>
-              <input type="radio" class="genq" id="d">
-              <label> No </label>
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <h2>Question</h2><br>
-              <input type="radio" class="genq" id="e">
-              <label> Yes </label><br>
-              <input type="radio" class="genq" id="f">
-              <label> No </label>
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <h2>Question</h2><br>
-              <input type="radio" class="genq" id=g>
-              <label> Yes </label><br>
-              <input type="radio" class="genq" id="h">
-              <label> No </label>
-            </td>
-          </tr>
-        </table>
-        <!-- add a form for information, after submited as for information then give answer -->
-      </div>
-      <button type = "submit" class = "flex4">Submit</button>
-      <div class="flex5">
-      <h3>Current Weather in NYC: <span id = 'nyc'></span></h3>
 
+      <div class="hero-image">
+        <img src="Mushie.jpg" alt="Entheogenic mushroom specimens and botanicals">
+      </div>
+
+      <div class="flex3">
+        <h2 class="tree-title">Dosage Decision Tree</h2>
+        <p class="tree-subtitle">Answer the questions below to find your recommended dose level.</p>
+
+        <div id="decision-tree">
+          <div class="question-card" id="q1">
+            <h3>Question 1 of 4</h3>
+            <p class="question-text">Have you ever taken psilocybin mushrooms before?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q1" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q1" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q2-new">
+            <h3>Question 2 of 4</h3>
+            <p class="question-text">Are you currently taking any SSRIs or psychiatric medications?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q2-new" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q2-new" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q2-exp">
+            <h3>Question 2 of 4</h3>
+            <p class="question-text">Was your last experience positive and comfortable?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q2-exp" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q2-exp" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q3-new-med">
+            <h3>Important Notice</h3>
+            <p class="question-text">SSRIs and other psychiatric medications can interact with psilocybin. Please consult with a healthcare professional before proceeding.</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q3-new-med" data-answer="yes">I understand, continue</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q3-new-clear">
+            <h3>Question 3 of 4</h3>
+            <p class="question-text">Are you in a calm, safe, and comfortable environment with a trusted sitter?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q3-new-clear" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q3-new-clear" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q3-exp-good">
+            <h3>Question 3 of 4</h3>
+            <p class="question-text">Are you looking for a deeper, more intense experience this time?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q3-exp-good" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q3-exp-good" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q3-exp-bad">
+            <h3>Question 3 of 4</h3>
+            <p class="question-text">Do you feel mentally and emotionally ready to try again at a lower dose?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q3-exp-bad" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q3-exp-bad" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <div class="question-card hidden" id="q4-intensity">
+            <h3>Question 4 of 4</h3>
+            <p class="question-text">Do you have 6+ hours free with no responsibilities?</p>
+            <div class="btn-group">
+              <button class="btn-yes" data-question="q4-intensity" data-answer="yes">Yes</button>
+              <button class="btn-no" data-question="q4-intensity" data-answer="no">No</button>
+            </div>
+          </div>
+
+          <!-- Result cards -->
+          <div class="result-card hidden" id="result-micro">
+            <h3>Recommended: Microdose</h3>
+            <div class="dose-amount">0.1g &ndash; 0.3g dried</div>
+            <p>A sub-perceptual dose. You won't feel "high" but may notice improved mood, creativity, and focus. Perfect for beginners or those wanting subtle benefits without a full trip. Can be taken every 3 days.</p>
+            <a href="../Dosage_guide/dguide.html" class="guide-link">View Full Dosage Guide</a>
+            <button class="btn-restart" onclick="restartTree()">Start Over</button>
+          </div>
+
+          <div class="result-card hidden" id="result-low">
+            <h3>Recommended: Low Dose</h3>
+            <div class="dose-amount">0.5g &ndash; 1.0g dried</div>
+            <p>A gentle introduction. Expect mild visual enhancement, heightened emotions, and a sense of wonder. Good for first-timers in a comfortable setting. Effects last 3-4 hours.</p>
+            <a href="../Dosage_guide/dguide.html" class="guide-link">View Full Dosage Guide</a>
+            <button class="btn-restart" onclick="restartTree()">Start Over</button>
+          </div>
+
+          <div class="result-card hidden" id="result-moderate">
+            <h3>Recommended: Moderate Dose</h3>
+            <div class="dose-amount">1.5g &ndash; 2.5g dried</div>
+            <p>The classic "museum dose." Clear visual distortions, deep introspection, emotional waves, and a strong connection to nature and music. Set aside 4-6 hours. Have a sitter present.</p>
+            <a href="../Dosage_guide/dguide.html" class="guide-link">View Full Dosage Guide</a>
+            <button class="btn-restart" onclick="restartTree()">Start Over</button>
+          </div>
+
+          <div class="result-card hidden" id="result-heroic">
+            <h3>Recommended: Heroic Dose</h3>
+            <div class="dose-amount">3.5g &ndash; 5.0g dried</div>
+            <p>A profound, ego-dissolving experience. Intense visuals, deep spiritual insights, and potential for life-changing perspective shifts. Only for experienced users in a safe setting with a trusted sitter. Allow 6-8 hours.</p>
+            <a href="../Dosage_guide/dguide.html" class="guide-link">View Full Dosage Guide</a>
+            <button class="btn-restart" onclick="restartTree()">Start Over</button>
+          </div>
+
+          <div class="result-card hidden" id="result-wait">
+            <h3>Recommendation: Wait</h3>
+            <div class="dose-amount">Not right now</div>
+            <p>Set and setting are everything. It's important to be in a safe, comfortable environment with no pressing obligations. Take time to prepare your space, find a trusted sitter, and make sure you're in a positive headspace before journeying. There's no rush.</p>
+            <button class="btn-restart" onclick="restartTree()">Start Over</button>
+          </div>
+
+          <div class="result-card hidden" id="result-not-ready">
+            <h3>Recommendation: Take More Time</h3>
+            <div class="dose-amount">Integration first</div>
+            <p>If your last experience was difficult, it's wise to take time to integrate and process before trying again. Consider journaling, meditation, or speaking with an integration therapist. When you feel ready, start with a microdose.</p>
+            <a href="../Dosage_guide/dguide.html" class="guide-link">View Full Dosage Guide</a>
+            <button class="btn-restart" onclick="restartTree()">Start Over</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex5">
+        <h3>Current Weather in NYC: <span id="nyc"></span></h3>
       </div>
     </div>
   </body>
