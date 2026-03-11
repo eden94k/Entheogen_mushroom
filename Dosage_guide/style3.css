@@ -1,0 +1,134 @@
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.navbar {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0,0,0,0.3);
+}
+
+.navbar li {
+  display: inline;
+  list-style: none;
+}
+
+.navbar a {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  padding: 4px 8px;
+  transition: all 0.2s ease;
+}
+
+.navbar a:hover {
+  color: white;
+  font-style: italic;
+}
+
+.display-4 {
+  color: white;
+}
+
+.lead {
+  color: rgba(255,255,255,0.7);
+}
+
+.dose-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  color: #e0e0e0;
+}
+
+.dose-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(168,216,168,0.4);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.dose-level {
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 8px;
+}
+
+.dose-card .card-title {
+  color: #a8d8a8;
+  font-size: 1.4em;
+  margin-bottom: 8px;
+}
+
+.dose-range {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #c8e6c9;
+}
+
+.dose-card hr {
+  border-color: rgba(255,255,255,0.15);
+}
+
+.effects-list li {
+  padding: 4px 0;
+  font-size: 0.95em;
+  color: rgba(255,255,255,0.8);
+}
+
+.effects-list li::before {
+  content: "\2022 ";
+  color: #a8d8a8;
+  margin-right: 6px;
+}
+
+.dose-duration {
+  margin-top: 15px;
+  font-size: 0.85em;
+  color: rgba(255,255,255,0.5);
+  font-style: italic;
+}
+
+.safety-section h2 {
+  color: white;
+}
+
+.safety-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 25px;
+  height: 100%;
+}
+
+.safety-card h4 {
+  color: #a8d8a8;
+  margin-bottom: 12px;
+  font-size: 1.3em;
+}
+
+.safety-card p {
+  color: rgba(255,255,255,0.8);
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.cta-btn {
+  border-color: #a8d8a8;
+  color: #a8d8a8;
+}
+
+.cta-btn:hover {
+  background: rgba(168,216,168,0.2);
+  border-color: #a8d8a8;
+  color: white;
+}
+
+#card-micro { border-top: 3px solid #81c784; }
+#card-low { border-top: 3px solid #66bb6a; }
+#card-moderate { border-top: 3px solid #ffa726; }
+#card-heroic { border-top: 3px solid #ef5350; }
